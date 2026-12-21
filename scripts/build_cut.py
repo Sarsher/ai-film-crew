@@ -26,11 +26,10 @@ from pathlib import Path
 
 import numpy as np
 
-from _media import db, ffmpeg, load_audio, loudness, probe, save_audio
+from _media import COLOUR, MARKS, db, ffmpeg, load_audio, loudness, probe, save_audio
 
 SR = 48000
 STILLS = {".png", ".jpg", ".jpeg", ".webp"}
-COLOUR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 
 
 def fade(x, start=0.012, end=0.015):
@@ -105,7 +104,7 @@ def picture(s, fps, size, out, preview):
         z = f"{zoom}*(1+({push}-1)*on/{last})" if push > 1 else f"{zoom}*(1/{push})*(1-(1-{push})*on/{last})"
         chain += [f"scale={w * k}:{h * k}:force_original_aspect_ratio=increase:flags=lanczos", f"crop={w * k}:{h * k}",
                   f"zoompan=z='{z}':x='(iw-iw/zoom)*{x}':y='(ih-ih/zoom)*{y}':d=1:s={w}x{h}:fps={fps}"]
-    chain += ["scale=out_range=tv:out_color_matrix=bt709", "setsar=1", "format=yuv420p"]
+    chain += ["scale=out_range=tv:out_color_matrix=bt709", "setsar=1", "format=yuv420p", MARKS]
     source = ["-loop", 1, "-framerate", fps, "-i", s["path"]] if s["still"] else ["-ss", max(0, s["a"] - 0.25 / fps), "-i", s["path"]]
     ffmpeg(*source, "-an", "-vf", ",".join(chain), "-frames:v", s["frames"], "-c:v", "libx264", "-preset", "ultrafast",
            "-crf", 28 if preview else 6, *COLOUR, out)
@@ -195,7 +194,7 @@ def main():
             chain = f"volume={cut['master_lufs'] - now:.2f}dB"
         ffmpeg("-f", "concat", "-safe", 0, "-i", tmp / "list.txt", "-i", tmp / "mix.wav", "-map", "0:v", "-map", "1:a",
                "-r", fps, "-frames:v", frames, "-c:v", "libx264", "-preset", "ultrafast" if a.preview else "medium", "-crf", 28 if a.preview else 16,
-               "-pix_fmt", "yuv420p", *COLOUR, "-af", chain + ",alimiter=limit=0.84:level=false", "-ar", SR, "-c:a", "aac", "-b:a", "256k",
+               "-pix_fmt", "yuv420p", "-vf", MARKS, *COLOUR, "-af", chain + ",alimiter=limit=0.84:level=false", "-ar", SR, "-c:a", "aac", "-b:a", "256k",
                "-t", length, "-movflags", "+faststart", a.out)
     i, peak = loudness(a.out)
     timeline = Path(a.out).with_suffix(".timeline.json")

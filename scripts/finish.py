@@ -9,7 +9,7 @@ and no detail. Black gaps, frozen shots and holes in the sound are not touched: 
 import argparse
 from pathlib import Path
 
-from _media import ffmpeg, loudness, probe
+from _media import COLOUR, MARKS, ffmpeg, loudness, probe
 
 
 def main():
@@ -30,8 +30,8 @@ def main():
         p.error(f"the film is {w0}x{h0}: turning it into {a.size} needs a new framing, not a resize")
     same = (w0, h0) == (w, h) and a.speed == 1 and v["avg_frame_rate"] == v["r_frame_rate"] and v["codec_name"] == "h264" and v.get("pix_fmt") == "yuv420p"
     picture = ["-c:v", "copy"] if same else [
-        "-vf", f"setpts=PTS/{a.speed},fps={m['fps']},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos:out_range=tv:out_color_matrix=bt709,crop={w}:{h},setsar=1,format=yuv420p",
-        "-c:v", "libx264", "-crf", 16, "-preset", "medium", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+        "-vf", f"setpts=PTS/{a.speed},fps={m['fps']},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos:out_range=tv:out_color_matrix=bt709,crop={w}:{h},setsar=1,format=yuv420p,{MARKS}",
+        "-c:v", "libx264", "-crf", 16, "-preset", "medium", *COLOUR]
     sound = []
     if m["audio"]:
         now, _ = loudness(a.film)

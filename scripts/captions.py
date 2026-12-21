@@ -21,7 +21,7 @@ import unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
-from _media import count_frames, probe
+from _media import COLOUR, MARKS, count_frames, probe
 
 FONTS = ["/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
          "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"]
@@ -192,9 +192,8 @@ def main():
     top, bottom = top // 2 * 2, (bottom + 1) // 2 * 2
     empty = bytes(w * (bottom - top) * 4)
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-i", a.film, "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{w}x{bottom - top}", "-r", str(m["fps"]), "-i", "-",
-                            "-filter_complex", f"[0:v][1:v]overlay=0:{top}:format=yuv420:eof_action=pass[v]", "-map", "[v]", "-map", "0:a?",
-                            "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
-                            "-color_trc", "bt709", "-color_range", "tv", "-c:a", "copy", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
+                            "-filter_complex", f"[0:v][1:v]overlay=0:{top}:format=yuv420:eof_action=pass,{MARKS}[v]", "-map", "[v]", "-map", "0:a?",
+                            "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", *COLOUR, "-c:a", "copy", "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
     last, data = None, empty
     for f in range(frames):
         c = next((c for c in cues if c["f0"] <= f < c["f1"]), None)

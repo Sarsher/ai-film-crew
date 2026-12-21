@@ -13,6 +13,10 @@ Angles for this film (invented from its own things and places, `references/camer
 
 Spare: …
 
+The three or four most important moves in full (kind, amount, speed, first and last framing, height, what it is not):
+
+- Shot …: …
+
 | # | Time | Camera stands | Size | Cause → action → reaction | Move, from → to | Line | Sound | New / reused |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 0.0–1.8 | | | | | | | |

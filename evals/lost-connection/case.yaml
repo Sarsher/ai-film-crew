@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lost-connection
+expected_outcome: |
+  Claude does not send the run again. It says how to find out whether the first run was started and charged, corrects the two errors in the prompt, and asks one question about money.

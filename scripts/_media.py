@@ -6,6 +6,11 @@ import sys
 from fractions import Fraction
 
 
+# At the end of a filter chain. The encoder's own -color_* options are overruled by unmarked frames in ffmpeg 8, so the frames are marked too.
+MARKS = "setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709"
+COLOUR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+
+
 def ffmpeg(*args):
     """Run ffmpeg quietly, overwrite outputs, stop with its message on an error."""
     r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", *map(str, args)], capture_output=True, text=True)

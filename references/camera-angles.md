@@ -86,6 +86,8 @@ The face must stay sharp, so the interest comes from the start of the move:
 | Under the seller's elbow | He walks away and uncovers the table | Write it as a wipe: he steps aside and opens the view |
 | A drone arrives over one man's shoulder at the other | It arrived at the wrong man | Name the final face twice: at the end of the move and as the speaker |
 
+A front with openings (a loudspeaker grille, slats, strings) may work like a rim, with the camera behind it looking out. Nobody has tested it here, so plan a replacement.
+
 Look at the returned shot before calling it a mistake. Several of these were kept because the picture was good and told the same thing.
 
 ## 8. The camera paragraph
@@ -93,6 +95,8 @@ Look at the returned shot before calling it a mistake. Several of these were kep
 This wording worked in place of the calm camera paragraph of `assets/video-prompt-template.md`:
 
 > THE CAMERA is the third character: it looks from places where nobody expects a camera. Two instruments. 1) HAND CAMERA: a small light camera that fits inside a bag, lies on the table, looks through things. 2) FLYING CAMERA, a small quiet drone, in Shots <1, 9, 15 and 20>: long smooth curves, real parallax, it never shakes. The pace is the same confident medium pace everywhere. Each shot has ONE move that begins at its first frame, speeds up gently and settles on a clear, steady framing. Whenever a face is in frame and speaking, it is sharp, steady, well lit, the mouth fully visible.
+
+Put in your own shot numbers. Without a drone shot, as in a small room, leave the second instrument out.
 
 Begin each unusual shot with the instrument in capitals: `HAND CAMERA AT THE BOTTOM OF THE PAPER BAG, …`.
 
@@ -138,4 +142,4 @@ General film craft, **not checked** on the clips above. Test one shot before bui
 
 Speed changes, whip transitions and exact match cuts are more reliable in the edit than in one generation.
 
-When the same move must come out twice, fix it fully: kind of move, direction, distance or degrees, speed, framing at the start, framing at the end, and the move it is **not** ("the camera travels, it does not zoom").
+When the same move must come out twice, write it in full: `camera.md`, section 5.

@@ -32,6 +32,7 @@ For unusual angles replace the camera paragraph with the one in `references/came
 
 Before sending
 
+- [ ] The silent opening second is extra: a 20 s film is a run of 21 s. If the run may not be longer, leave it out and begin with half a second without speech.
 - [ ] Shot times add up to the film plus the silent opening second, and after trimming the voice begins within the first half second.
 - [ ] Every line equals the approved text and the voice file.
 - [ ] Every shot says who speaks, who listens, and whose mouth is seen.

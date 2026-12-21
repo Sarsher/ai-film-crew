@@ -40,9 +40,9 @@ Densest place: 17.8–21.8, nine words over one picture. If it does not fit, "al
 | 9 | The situation returns, handled differently | yes | the open watch at 11.8 and at 26.4 |
 | 10 | Question open until the last fifth | partly | answered at 24 of 42 s. The new question (what will he tell her?) carries the rest |
 | 12 | Nothing can be cut | fixed | a line about the price of the watch is gone |
-| 14 | No line describes the picture | fixed | "He died nine years ago" became the dry place under the umbrella |
-| 17 | Object ends changed | yes | defect → present |
-| 20 | Honesty | yes | invented people, no claims |
+| 16 | No line describes the picture | fixed | "He died nine years ago" became the dry place under the umbrella |
+| 20 | Object ends changed | yes | defect → present |
+| 24 | Honesty | yes | invented people, no claims |
 
 ## Open points
 
