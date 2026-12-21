@@ -74,7 +74,7 @@ Rules:
 - Mark which shots reuse existing material and from which film. If the footage has been published before, say so, because platforms recognise repeated pictures.
 - Attach the opening check (`references/screenwriter.md` section 2) and the total price of the generations.
 
-The template is `assets/shot-plan-template.md`. Camera choices come from `references/camera.md`.
+The template is `assets/shot-plan-template.md`. Camera choices come from `references/camera.md`, unusual places from `references/camera-angles.md`.
 
 ## 8. Reviewing pictures and takes
 

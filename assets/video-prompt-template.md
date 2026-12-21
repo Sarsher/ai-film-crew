@@ -28,6 +28,8 @@ SOUND: only the real sounds written in the shots, close and clear.
 LEAVE OUT: background music, singing, captions, subtitles, watermark, logos, extra people, extra fingers, theatrical acting, wide-open eyes, slow motion, cross-dissolves, <slips expected here>.
 ```
 
+For unusual angles replace the camera paragraph with the one in `references/camera-angles.md`, section 8.
+
 Before sending
 
 - [ ] Shot times add up to the film plus the silent opening second, and after trimming the voice begins within the first half second.

@@ -12,7 +12,7 @@ Four roles, one film. Each role has its own guide, its own deliverable and the r
 |---|---|---|---|
 | Screenwriter | `references/screenwriter.md` | Idea cards, script with a critic pass | an idea with nothing to see or no turn |
 | Director | `references/director.md` | Vision, style, acting, shot plan, review of frames | a script line that explains the picture |
-| Camera operator | `references/camera.md` | Camera place, size, move and light for every shot | a shot without a physical camera place |
+| Camera operator | `references/camera.md`, for a live-action shot plan also `references/camera-angles.md` | Camera place, size, move and light for every shot | a shot without a physical camera place |
 | Both, workshop | `references/generation.md` | Cards, voices, video prompt, settings and price | a run whose cards or voices are not approved |
 | Editor | `references/editor.md` | Cut, lips, sound, subtitles, final check | a take that does not fit the plan |
 
@@ -25,7 +25,7 @@ Find the first step below that is not done, and begin there. Do not restart a fi
 - "Make me a film / reel / ad about …" → step 1.
 - "Here is my script" → critic pass (screenwriter, section 9) in short, then step 3.
 - "Write a prompt for this scene" → check that style, people, place, sides and spoken lines are known; fill the gaps with stated assumptions; step 6. A single prompt does not need the whole path.
-- "The camera is dull" / "make it cinematic" → camera guide, rewrite the shot plan first and the prompt second. Keep the lines, their order and the length unless asked; if the opening is slow, say so and offer a fix.
+- "The camera is dull" / "make it cinematic" → camera guide and the catalogue of angles, rewrite the shot plan first and the prompt second. Keep the lines, their order and the length unless asked; if the opening is slow, say so and offer a fix.
 - "Fix this video" → watch it: `scripts/inspect_clip.py`, then the editor guide; free repairs before new generations.
 - "Why did nobody watch it?" → screenwriter section 2, and the companion skill `reels-hook-lab` if it is installed.
 

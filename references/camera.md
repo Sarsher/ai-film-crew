@@ -34,11 +34,14 @@ The objection heard here about generated stills was "you are not using an operat
 
 Plan them in the first draft of a live-action film, not after a complaint about dull work. A mix that was approved for a 44 s film of 20 shots: 4–5 drone shots, about half of the shots from unusual spots, everything at the same smooth medium pace, important lines on a clean face.
 
+The table gives the idea. For the plan itself take the places from `camera-angles.md`: about thirty angles with ready sentences and what the model really returned.
+
 | Place | What it gives | Good for |
 |---|---|---|
 | Inside a bag, box, drawer | A face looks in; the object becomes huge | Desire, greed, discovery |
-| Bottom of a cup, liquid pours onto the lens | A strong start or end | Punchline, closing |
-| Riding on an object (teapot, tray, cart) | The object stands still and the world tilts | Calm person in a loud place |
+| At the rim or bottom of a cup, liquid pours towards the lens | A strong start or end | Punchline, closing |
+| Through a loop, a gap, blinds, branches | A frame inside the frame | Secrets, a stranger's view |
+| Along with a moving object (teapot, tray, cart) | The object stays large, the room goes by | Calm person in a loud place |
 | Following a rolling or falling thing along the table | Leads the eye from one person to another | Changing the speaker |
 | Under an elbow, through a railing, between microphones | Overhearing | Secrets, bargaining |
 | From the floor upwards | Weight, comedy, empty pockets | Defeat, joke |
@@ -116,6 +119,7 @@ Medium pace is the default: eased start, eased stop, no shake. Use whip pans and
 ## 11. Check before the plan goes to the director
 
 - [ ] No two neighbours with the same size and angle.
+- [ ] The unusual shots look through something or follow something (`camera-angles.md`, sections 1 and 7).
 - [ ] Each shot names a physical spot, a height, one move and its end.
 - [ ] Both people are visible together at least three times.
 - [ ] The film has shots where nobody talks.
