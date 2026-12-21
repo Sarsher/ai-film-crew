@@ -34,7 +34,7 @@ The objection heard here about generated stills was "you are not using an operat
 
 Plan them in the first draft of a live-action film, not after a complaint about dull work. A mix that was approved for a 44 s film of 20 shots: 4–5 drone shots, about half of the shots from unusual spots, everything at the same smooth medium pace, important lines on a clean face.
 
-The table gives the idea. For the plan itself take the places from `camera-angles.md`: about thirty angles with ready sentences and what the model really returned.
+The table gives the idea. `camera-angles.md` holds about thirty tested angles with ready sentences and what the model really returned. Take the principle from there and invent similar angles from the objects and the place of this film (its section 9).
 
 | Place | What it gives | Good for |
 |---|---|---|
@@ -119,6 +119,7 @@ Medium pace is the default: eased start, eased stop, no shake. Use whip pans and
 ## 11. Check before the plan goes to the director
 
 - [ ] No two neighbours with the same size and angle.
+- [ ] About one shot in three has an angle invented from the objects and the place of this very film.
 - [ ] The unusual shots look through something or follow something (`camera-angles.md`, sections 1 and 7).
 - [ ] Each shot names a physical spot, a height, one move and its end.
 - [ ] Both people are visible together at least three times.

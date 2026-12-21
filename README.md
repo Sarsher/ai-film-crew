@@ -24,7 +24,7 @@ AI video goes wrong in repeatable ways: the camera stands nowhere, faces drift, 
 | `references/screenwriter.md` | Ideas, first line, structures from 7 s to 3 min, dialogue, critic checklist |
 | `references/director.md` | Vision, style, acting, staging, shot plan, review of frames |
 | `references/camera.md` | Real and unexpected camera places, moves, lens, light, vertical frame |
-| `references/camera-angles.md` | About thirty unusual angles with prompt sentences, and which of them really came out |
+| `references/camera-angles.md` | About thirty unusual angles with prompt sentences and their real results, and a method to invent similar ones for each new film |
 | `references/generation.md` | Character, place and props cards, voices, video prompt, settings and price, model notes |
 | `references/editor.md` | Cut, lips, sound, free repairs, subtitles, final check |
 | `assets/` | Templates for the script, shot plan, video prompt, cut and subtitles |

@@ -1,10 +1,12 @@
 # Interesting angles: a catalogue with results
 
-Read this when the shot plan of a live-action film is being written, or when somebody says the camera is dull. `camera.md` holds the rules; this file holds the places to choose from, ready sentences for the prompt, and what the model really returned.
+Read this when the shot plan of a live-action film is being written, or when somebody says the camera is dull. `camera.md` holds the rules; this file holds tested places, ready sentences for the prompt, and what the model really returned.
+
+**It is a starting point and not a menu.** Learn from it which kinds of angle work, then invent similar ones out of the things and places of the film being made: section 9. A plan that only repeats this list is not finished.
 
 **Where the results come from.** Finished talking films of 43–46 s with 16–22 shots each, generated with Happy Wan at 480p, one run per shot. About forty unusual shots from six films were compared with their prompts on rows of frames. Another model may behave differently: treat "came out" as a good bet and not as a promise.
 
-Contents: 1 The main finding · 2 Look through something · 3 Go along with something · 4 Odd heights · 5 Drone · 6 Under a spoken line · 7 What came back different · 8 The camera paragraph · 9 How to mix them · 10 Classic tricks
+Contents: 1 The main finding · 2 Look through something · 3 Go along with something · 4 Odd heights · 5 Drone · 6 Under a spoken line · 7 What came back different · 8 The camera paragraph · 9 Invent angles for this film · 10 Classic tricks
 
 ## 1. The main finding
 
@@ -94,11 +96,29 @@ This wording worked in place of the calm camera paragraph of `assets/video-promp
 
 Begin each unusual shot with the instrument in capitals: `HAND CAMERA AT THE BOTTOM OF THE PAPER BAG, …`.
 
-## 9. How to mix them
+## 9. Invent angles for this film, then choose
 
-For 40–45 s with about 20 shots: 4–5 by drone, 6–8 from sections 2–4, the rest clean faces from section 6, and one shot that stands still. Use a place once. Repeat it only when the story returns to it with a different meaning.
+The places above belong to other films. A sack of nuts in a film about a hair salon would be a foreign body. Take the principle and find its like in the world of the film you are making. Do this for every new shot plan without being asked, and before filling the table.
 
-Choose by the object of the film: list what the people touch (bag, bowl, phone, key), and ask of each whether the lens can look through it, follow it, or be closed by it. That gives angles no other film has.
+1. **List the world of the film** from its script: things people touch; openings and see-through surfaces; things that move, pour, roll or fall; the highest and the lowest point of the place; who else could be watching (a child, an animal, a neighbour, a passer-by).
+2. **Ask each of them four questions.** Can the lens look *through* it? Can the lens *follow* it to a face? Can it *cover* the lens at the end? What does the scene look like *from where it stands*?
+3. **Write 10–15 candidates**, one line each: what fills the edge of the frame, what is seen beyond it, which moment of the story.
+4. **Keep the ones that tell something**: who is stronger, who hides, what has just changed. Drop those that are only clever, those hiding a mouth on an important line, and those the user's last films already used.
+5. **Choose about one shot in three**: 6–8 for a film of 40–45 s, three or four for 15–20 s. The strongest three go to the opening, the turn and the ending. Let one of them return later with a new meaning.
+6. **Mark each**: *close to a tested one* (name it) or *new, untested*. Take no more than three new ones into one paid run, each with a plain shot that could replace it.
+7. **Show the user** the chosen ones with half a sentence of reason, and two spare ones.
+
+What the method gives in other worlds. These are untested ideas that show the way of thinking, not a list to copy:
+
+| Film | Things in its world | Look through | Follow | Another place |
+|---|---|---|---|---|
+| Hair salon | mirror, comb, basin, falling hair, cape | the teeth of a comb, large and soft, her eyes beyond | a cut lock falling to the floor beside a pair of worn shoes | low by the basin, water running past, her face upside down |
+| Night bakery | oven mouth, trays, flour, window, paper | the dark arch of the oven mouth, his face lit by fire | a loaf sliding along the wooden shelf to a hand | outside at the sill, a wrapped loaf steaming in the cold |
+| Courier in the rain | bag, letter slot, doorbell, wheel, stairs | the slot of a door: wet shoes, then two eyes bending down | the front wheel through a puddle to the kerb where she waits | the mouth of the open bag as he looks for one missing parcel |
+| Car workshop | wheel, jack, nut, lamp, oily rag | the holes of a wheel rim, the owner pacing behind it | a dropped nut rolling under the car to a hand | from under the car: only shoes, then a face bends down |
+| Exam at school | desk, blackboard, chair legs, paper plane | a row of chair legs, one nervous foot | a folded note passing from hand to hand | from the teacher's desk, a pile of papers large, one empty seat |
+
+**How many.** For 40–45 s with about 20 shots: 4–5 by drone when the place is large enough, 6–8 invented ones, the rest clean faces from section 6, and one shot that stands still. Use a place once; repeat it only when the story returns to it with a different meaning.
 
 ## 10. Classic tricks
 

@@ -6,6 +6,13 @@ Light: <source, direction, colour, what the shadows do>.
 Sides, seen from <where>: A always left, by …; B always right, by …. Sitting / standing: …
 Things and where they lie at the start: …
 
+Angles for this film (invented from its own things and places, `references/camera-angles.md` section 9):
+
+| Thing or place | What fills the edge of the frame → what is seen beyond | Moment | Why it tells something | Tested kind / new | Plain replacement |
+|---|---|---|---|---|---|
+
+Spare: …
+
 | # | Time | Camera stands | Size | Cause → action → reaction | Move, from → to | Line | Sound | New / reused |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 0.0–1.8 | | | | | | | |
