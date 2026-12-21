@@ -1,0 +1,12 @@
+{
+  "size": 66,
+  "y": 1450,
+  "colour": "FFFFFF",
+  "spoken": "FFC83D",
+  "outline": 6,
+  "cues": [
+    {"t": "This watch is broken."},
+    {"t": "Five minutes fast."},
+    {"t": "For thirty years now.", "y": 1300}
+  ]
+}
